@@ -1,0 +1,11 @@
+# model weights are downloaded, not committed (see scripts/download_weights.py)
+weights/
+
+__pycache__/
+*.pyc
+.cache/
+
+# local test output
+*_anon.mp4
+*_anon.jpg
+*_anon.png
